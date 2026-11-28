@@ -1,0 +1,6 @@
+{
+  "name": "L'Oréal Smart Product Advisor",
+  "description": "Personalized AI beauty advisor for discovering L'Oréal skincare, makeup, haircare, and fragrances, along with tailored daily routines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

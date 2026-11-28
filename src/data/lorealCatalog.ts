@@ -1,7 +1,7 @@
 import type {ProductSpotlight, PromptStarter} from '../types/chat';
 
 export const HERO_ATELIER_IMAGE =
-  '/src/assets/images/loreal_hero_atelier_1795761260155.jpg';
+  './src/assets/images/loreal_hero_atelier_1795761260155.jpg';
 
 export const PRODUCT_SPOTLIGHTS: ProductSpotlight[] = [
   {
@@ -12,7 +12,7 @@ export const PRODUCT_SPOTLIGHTS: ProductSpotlight[] = [
     keyActive: 'Macro & Micro Hyaluronic Acid',
     description:
       'Dual-molecular hydration serum formulated to visibly plump skin, smooth fine dehydration lines, and reinforce barrier resilience without heaviness.',
-    image: '/src/assets/images/loreal_skincare_serum_1795761262317.jpg',
+    image: './src/assets/images/loreal_skincare_serum_1795761262317.jpg',
     imageAlt:
       'L’Oréal ruby glass hyaluronic acid facial serum bottle resting on warm travertine stone',
     advisorPrompt:
@@ -26,7 +26,7 @@ export const PRODUCT_SPOTLIGHTS: ProductSpotlight[] = [
     keyActive: '1% Hyaluronic Acid · Mineral Pigments',
     description:
       'Breathable skin-first foundation serum paired with satin-matte lip pigments for luminous, buildable Parisian coverage that moves naturally.',
-    image: '/src/assets/images/loreal_makeup_foundation_1795761261424.jpg',
+    image: './src/assets/images/loreal_makeup_foundation_1795761261424.jpg',
     imageAlt:
       'L’Oréal glass tinted serum foundation bottle beside a black and gold matte lipstick on travertine',
     advisorPrompt:
@@ -40,7 +40,7 @@ export const PRODUCT_SPOTLIGHTS: ProductSpotlight[] = [
     keyActive: '2% Hyaluronic Care Complex',
     description:
       'Weightless botanical haircare elixir and cleansing ritual engineered to seal the hair cuticle, restore bounce, and tame humidity-induced frizz.',
-    image: '/src/assets/images/loreal_haircare_elixir_1795761262419.jpg',
+    image: './src/assets/images/loreal_haircare_elixir_1795761262419.jpg',
     imageAlt:
       'Translucent amethyst glass botanical haircare serum bottle on polished travertine marble',
     advisorPrompt:
@@ -54,7 +54,7 @@ export const PRODUCT_SPOTLIGHTS: ProductSpotlight[] = [
     keyActive: 'Orange Blossom · Vanilla Bourbon · Amber',
     description:
       'Explore iconic L’Oréal Luxe fragrance silhouettes across warm floral, luminous citrus, and woody amber accords curated for day-to-evening wear.',
-    image: '/src/assets/images/loreal_fragrance_flacon_1795761262468.jpg',
+    image: './src/assets/images/loreal_fragrance_flacon_1795761262468.jpg',
     imageAlt:
       'Faceted architectural crystal perfume flacon with warm amber scent and gold geometric cap',
     advisorPrompt:
